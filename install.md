@@ -29,4 +29,4 @@ brew install --cask powershell
 ```
 Wait but what if I use Linux? [You can figure it out](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-linux)
 
-That concludes our installation and setup! Now we can begin writting tests!
+That concludes our installation and setup! Now we can begin writing tests!
