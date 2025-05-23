@@ -6,3 +6,6 @@ If you have not yet started with adding a tet repo, check out the [install & set
 
 # Testing
 If you need help writing tests, take a look at the [Playwright docs](https://playwright.dev/dotnet/docs/writing-tests) or my [guide](writingTests)
+
+# Hydration
+If your tests are failing on the first test run of a clean build, but pass the second test run on the same build, check out the [hydration issue](hydration)
